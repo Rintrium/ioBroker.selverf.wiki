@@ -3,7 +3,7 @@ Welcome to the ioBroker.selverf wiki! WIP
 # Prerequisites
 
 - This Adapter needs a "Selve Commeo USB-RF Gateway"
-- The gateway needs to be set up with the corresponding tool from Selve: [English version](https://www.selve.de/en/Service-downloads/Software/) [German version](https://www.selve.de/Service-Downloads/Software/)
+- The gateway needs to be set up with the corresponding tool from Selve: [English version](https://www.selve.de/en/Service-downloads/Software/) [German version] || (https://www.selve.de/Service-Downloads/Software/)
 
 # Connecting the adapter with the USB-Gateway (LINUX)
 
